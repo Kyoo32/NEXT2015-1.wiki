@@ -1,8 +1,8 @@
-# Welcome to the NEXT2015-1 wiki!
+## what I have learned in first semaster, NEXT
 
-![](file:///Users/katekyuwon/Google%20Drive/NEXT2015-1/%E1%84%89%E1%85%A9%E1%84%80%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%B5.JPG)
+![](https://drive.google.com/open?id=0BzuSMw3otZM_dmtVMGoxMmhmb3c)
 
-![](file:///Users/katekyuwon/Google%20Drive/NEXT2015-1/%E1%84%89%E1%85%A9%E1%84%80%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%B5_sw.JPG)
+![](https://drive.google.com/open?id=0BzuSMw3otZM_QUN0X1dFdmpFVDQ)
 
-![](file:///Users/katekyuwon/Google%20Drive/NEXT2015-1/%E1%84%89%E1%85%A9%E1%84%80%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%85%E1%85%B5_%E1%84%80%E1%85%B5%E1%84%8B%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8E%E1%85%B5.JPG)
+![](https://drive.google.com/file/d/0BzuSMw3otZM_OHZ3Q3ViM3RiQVk/view?usp=sharing)
 

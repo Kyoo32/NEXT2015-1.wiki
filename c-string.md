@@ -13,7 +13,7 @@
 		return n;
 	}
 
-2.
+	2.
 	size_t strlen(const char *s)
 	{
 		size_t n = 0;
@@ -23,7 +23,7 @@
 		return n;
 	}
 	
-3.
+	3.
 	size_t strlen(const char *s)
 	{
 		size_t n = 0;
@@ -32,7 +32,7 @@
 			n++;
 		return n;
 	}
-4.
+	4.
 	size_t strlen(const char *s)
 	{
 		size_t n = 0;
@@ -42,7 +42,7 @@
 		return n;
 	}
 
-5.
+	5.
 	size_t strlen(const char *s)
 	{
 		size_t n = 0;
@@ -52,7 +52,7 @@
 		return n;
 	}
 	
-6.
+	6.
 	size_t strlen(const char *s)
 	{
 		const char *p = s;
@@ -65,7 +65,7 @@
 
 	• 문자열 복사 함수
 	
-1.
+	1.
 	char* strcat(char *s1, const char *s2)
 	{
 		char *p = s1;
@@ -82,7 +82,7 @@
 		return s1;
 	}
 	
-2.
+	2.
 	char* strcat(char *s1, const char *s2)
 	{
 		char *p = s1;

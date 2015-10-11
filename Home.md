@@ -2,4 +2,7 @@
 
 ## Contents
 
+* Introduction to CS
+* C study
+
 >book list I read : [book](./book)
